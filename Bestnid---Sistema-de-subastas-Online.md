@@ -3,7 +3,7 @@
 ## 14/03/2015
 Se obtiene un acercamiento a la problematica y el dominio del proyecto a realizar por nimawa solicitado por los responsables de Bestnid.
 
-Software solicitado
+### Software solicitado
 Una subasta o remate es un
 a venta organizada de un producto basado en la competencia directa, es decir,
 aquel comprador (postor) que pague la mayor cantidad de dinero o de bienes es quien se quedará con el
