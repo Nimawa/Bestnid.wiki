@@ -1,16 +1,14 @@
 ### En este documento el cual se actualizara periodicamente, se redactara todo lo llevado a cabo por los desarrolladores y participantes del proyecto en orden cronologico, como asi tambien informacion que los desarrolladores consideren relevante incluir en el.
 
 ## 14/03/2015
-Se obtiene un acercamiento a la problematica y el dominio del proyecto a realizar por nimawa solicitado por los responsables de Bestnid.
+Se obtiene un acercamiento a la problematica y el dominio del proyecto a realizar por Nimawa solicitado por los responsables de Bestnid.
 
 ### Software solicitado
-Una subasta o remate es un
-a venta organizada de un producto basado en la competencia directa, es decir,
+Una subasta o remate es una venta organizada de un producto basado en la competencia directa, es decir,
 aquel comprador (postor) que pague la mayor cantidad de dinero o de bienes es quien se quedará con el
 producto en cuestión.
 Bestnid
-es considerado un remate, pero un tanto partic
-ular. En Bestnid el bien subastado no se adjudica al
+es considerado un remate, pero un tanto particular. En Bestnid el bien subastado no se adjudica al
 postor que más dinero haya ofrecido por él, sino que cada postor comunica por qué necesita dicho
 producto, y el subastador elegirá un ganador.
 
