@@ -1,1 +1,3 @@
-Welcome to the Bestnid wiki!
+## Bienvenidos a la Wiki de Bestnid!
+
+En este documento el cual se actualizara periodicamente, se redactara todo lo llevado a cabo por los desarrolladores y participantes del proyecto en orden cronologico, como asi tambien informacion que los desarrolladores consideren relevante incluir en el.
