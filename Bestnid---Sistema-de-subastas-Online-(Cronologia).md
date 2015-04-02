@@ -1,5 +1,3 @@
-### En este documento el cual se actualizara periodicamente, se redactara todo lo llevado a cabo por los desarrolladores y participantes del proyecto en orden cronologico, como asi tambien informacion que los desarrolladores consideren relevante incluir en el.
-
 ## 14/03/2015
 Se obtiene un acercamiento a la problematica y el dominio del proyecto a realizar por Nimawa solicitado por los responsables de Bestnid.
 
