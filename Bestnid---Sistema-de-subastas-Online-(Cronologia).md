@@ -60,7 +60,7 @@ Se notifica a los responsables de Bestnid que ya se encuentra disponible la docu
 El equipo de Nimawa se reune para definir los lineamientos de la proxima entrevista a llevarse a cabo el 9/04/2015
 
 ## 09/04/2015
-El equipo se reune con los ayudantes y se definen las siguientes tareas que se deben realizar:
+El equipo se reune con los responsables de Bestnid y se definen las siguientes tareas que se deben realizar:
 -Redacción de las Historias de Usuario
 -Confección del modelo conceptual
 
@@ -68,9 +68,9 @@ El equipo se reune con los ayudantes y se definen las siguientes tareas que se d
 El equipo se reune para confeccionar las Historias de Usuario y el modelo conceptual. Se preparan nuevas preguntas surgidas de las confección del material anteriormente mencionado.
 
 ## 16/04/2015
-El equipo se reune con los ayudantes que hacen las correcciones sobre las HU y modelo conceptual que debe ser entregado antes del 22 del corriente. Y nos explican el uso de Pivotal Tracker.
+El equipo se reune con los responsables de Bestnid se hacen las correcciones sobre las HU y modelo conceptual que debe ser entregado antes del 22 del corriente. 
 
 ## 21/04/2015
-El equipo se reune para terminar con la re_entrega y terminar con la segunda
+El equipo se reune para corregir la documentracion entregada anteriormente (SRS y entrevistas 1 y 2) y preparar la documentacion a entregar el 22/04/2015 Modelado Conceptual de la base de datos y Historias de usuario
 
 
