@@ -13,7 +13,8 @@ producto, y el subastador elegirá un ganador.
 Fase en la que se encuentra el proyecto: Elicitacion de requerimientos
 
 ## 17/03/2015
-El equipo de Nimawa se reune y se lleva a cabo una breve investigacion del dominio como tambien de problemas similares preexistentes en el mercado.
+El equipo de Nimawa se reune y se lleva a cabo una breve investigacion del dominio como tambien de problemas 
+similares preexistentes en el mercado.
 En base a la investigacion realizada, se redactan los contenidos de la entrevista N°1 con los responsables de Bestnid.
 
 ## 19/03/2015 
@@ -69,5 +70,7 @@ El equipo se reune para confeccionar las Historias de Usuario y el modelo concep
 ## 16/04/2015
 El equipo se reune con los ayudantes que hacen las correcciones sobre las HU y modelo conceptual que debe ser entregado antes del 22 del corriente. Y nos explican el uso de Pivotal Tracker.
 
+## 21/04/2015
+El equipo se reune para terminar con la re_entrega y terminar con la segunda
 
 
