@@ -73,4 +73,6 @@ El equipo se reune con los responsables de Bestnid se hacen las correcciones sob
 ## 21/04/2015
 El equipo se reune para corregir la documentracion entregada anteriormente (SRS y entrevistas 1 y 2) y preparar la documentacion a entregar el 22/04/2015 Modelado Conceptual de la base de datos y Historias de usuario
 
+## 22/04/2015
+Se crea la 3° página de la wiki con el link a la documentación del proyecto
 
