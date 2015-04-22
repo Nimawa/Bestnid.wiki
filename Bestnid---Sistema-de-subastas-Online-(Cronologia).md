@@ -76,3 +76,5 @@ El equipo se reune para corregir la documentracion entregada anteriormente (SRS 
 ## 22/04/2015
 Se crea la 3° página de la wiki con el link a la documentación del proyecto
 
+## 23/04/2015
+Se notifica a los responsables de Bestnid que ya se encuentra disponible el Modelo Conceptual en el repositorio github y las historias de usuario en el Pivotal Tracker, para su revisiòn.
