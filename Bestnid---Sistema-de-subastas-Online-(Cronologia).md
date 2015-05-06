@@ -78,3 +78,9 @@ Se crea la 3° página de la wiki con el link a la documentación del proyecto
 
 ## 22/04/2015
 Se notifica a los responsables de Bestnid que ya se encuentra disponible el Modelo Conceptual en el repositorio github y las historias de usuario en el Pivotal Tracker, para su revisiòn.
+
+## 05/05/2015
+Se reune el grupo para finalizar la tercera entrega (Plan de Gestion de Proyecto).
+
+## 06/05/2015
+Se notifica a los responsables de Bestnid que ya esta disponible el Plan de Gestion deProyecto en el repositorio GitHub.
