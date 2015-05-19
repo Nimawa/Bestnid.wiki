@@ -84,3 +84,13 @@ Se reune el grupo para finalizar la tercera entrega (Plan de Gestion de Proyecto
 
 ## 06/05/2015
 Se notifica a los responsables de Bestnid que ya esta disponible el Plan de Gestion deProyecto en el repositorio GitHub.
+
+## 07/05/2015
+Reunion con los ayudantes para tratar el documento Plan de Gestión de Proyecto Anexo de Administración del Tratamiento de Riesgos.
+
+## 12/05/2015
+Reunion de Nimawa para completar el Plan de Gestión de Proyecto Anexo de Administración del Tratamiento de Riesgos.
+
+## 14/05/2015
+Reunion con los ayudantes para tratar el documento sobre Interfaz.
+
