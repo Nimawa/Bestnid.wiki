@@ -14,6 +14,12 @@ Fase en la que se encuentra el proyecto: Elicitacion de requerimientos
 
 ## 17/03/2015
 El equipo de Nimawa se reune y se lleva a cabo una breve investigacion del dominio como tambien de problemas 
+
+## 21/03/2015
+El equipo se NIMAWA se reune para llevar a cabo el  pocket planning 
+
+## 21/03/2015
+El equipo se reune para terminar de puntuar las historias de usuario que nos comprometemos a hacer en la primera demo, desarrollar la base de datos y planificar el desarrollo  de cada tarea
 similares preexistentes en el mercado.
 En base a la investigacion realizada, se redactan los contenidos de la entrevista N°1 con los responsables de Bestnid.
 
