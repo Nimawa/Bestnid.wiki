@@ -1,1 +1,1 @@
-[Documentos] (https://github.com/Nimawa/Bestnid/tree/master/Documentacion)
+[Documentos] (https://github.com/Nimawa/Bestnid/tree/master/docs)
