@@ -17,3 +17,5 @@ Fase en la que se encuentra el proyecto: Elicitacion de requerimientos
 - Delledonne, Marcelo Ignacio (Scrum master)
 - Zarate, Nicolás Horacio (Desarrollador)
 - Ludueña, Walter Fabián (Desarrollador)
+
+El proyecto se encuentra en desarrollo
